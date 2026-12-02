@@ -27,7 +27,7 @@ Compile JSON/MongoDB-style conditions (`$eq`, `$gte`, `$in`, `$elemMatch`, `$eve
 | **Syntax** | Familiar MongoDB JSON query syntax | Custom expression / policy DSL | Custom JSON AST | MongoDB query syntax |
 | **Cross-language parity** | 5 languages locked to [`mongory-spec`](https://github.com/mongoryhq/mongory-spec) | Separate runtimes / heavy SDKs | Community ports vary in edge cases | JS/TS only |
 | **Visual debugging** | Built-in cost-sorted `explain` & short-circuit `trace` trees | Limited / external | None | None |
-| **Performance & footprint** | Zero-alloc Go hot-path, C99 arena core, 0-dep TS | Heavy parser/VM | Interpreted | Slower on large `$in` |
+| **Performance & footprint** | Go `0 B/op` hot-path, Ruby `2 objs/10k` (vs `mongoid` 113k–4.8M), JS `0.3–5.5 KiB/10k` (vs `mingo` 1.2–4.2 MiB), `<145 KB` 0-dep native exts ([benchmarks](https://mongoryhq.github.io/mongory-central/#benchmarks)) | Heavy parser/VM | Interpreted | Slower on large `$in` |
 
 ## Project
 
